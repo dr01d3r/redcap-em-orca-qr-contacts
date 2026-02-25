@@ -1,0 +1,11 @@
+{
+  "config": {
+    "autoloader-suffix": "_ORCA_QR_CONTACTS"
+  },
+  "require": {
+    "php": "^8.1",
+    "setasign/fpdi": "^2.6",
+    "setasign/fpdf": "^1.8",
+    "endroid/qr-code": "^5.1"
+  }
+}
