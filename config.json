@@ -1,0 +1,42 @@
+{
+  "name": "Orca QR Contacts",
+  "namespace": "ORCA\\OrcaQrContacts",
+  "description": "REDCap External Module to generate vCard 3.0 compatible QR codes and save them to PDF label templates for instant, scannable contact sharing.",
+  "authors": [
+    {
+      "name": "Chris Kadolph",
+      "email": "kadolph.christopher@marshfieldresearch.org",
+      "institution": "Marshfield Clinic Research Institute"
+    },
+    {
+      "name": "Leila Deering",
+      "email": "deering.leila@marshfieldresearch.org",
+      "institution": "Marshfield Clinic Research Institute"
+    }
+  ],
+  "framework-version": 16,
+  "auth-ajax-actions": [
+    "initialize-dashboard",
+    "save-module-config",
+    "do-test",
+    "do-run"
+  ],
+  "links": {
+    "project": [
+      {
+        "name": "Orca QR Contacts",
+        "icon": "fas fa-qrcode",
+        "url": "index.php",
+        "show-header-and-footer": true
+      }
+    ]
+  },
+  "project-settings": [
+    {
+      "key": "module-config",
+      "name": "(HIDDEN) Storage of custom module configuration",
+      "type": "json",
+      "hidden": true
+    }
+  ]
+}
